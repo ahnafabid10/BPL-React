@@ -1,0 +1,102 @@
+[
+  {
+    "player_name": "Shakib Al Hasan",
+    "player_img": "https://en.wikipedia.org/wiki/File:Shakib_Al_Hasan_(4)_(cropped).jpg",
+    "player_country": "Bangladesh",
+    "player_role": "All-rounder",
+    "rating": 9.2,
+    "bowling_style": "Slow left-arm orthodox",
+    "batting_style": "Left-handed",
+    "price": "$150,000"
+  },
+  {
+    "player_name": "Andre Russell",
+    "player_img": "https://en.wikipedia.org/wiki/File:Andre_Russell.jpg",
+    "player_country": "West Indies",
+    "player_role": "All-rounder",
+    "rating": 8.9,
+    "bowling_style": "Right-arm fast",
+    "batting_style": "Right-handed",
+    "price": "$180,000"
+  },
+  {
+    "player_name": "Tamim Iqbal",
+    "player_img": "https://en.wikipedia.org/wiki/File:Tamim_Iqbal_in_2018_(cropped).jpg",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "rating": 8.5,
+    "bowling_style": "Right-arm off break",
+    "batting_style": "Left-handed",
+    "price": "$120,000"
+  },
+  {
+    "player_name": "Chris Gayle",
+    "player_img": "https://en.wikipedia.org/wiki/File:Chris_Gayle_in_Dhaka_2018_(cropped).jpg",
+    "player_country": "West Indies",
+    "player_role": "Batsman",
+    "rating": 9.0,
+    "bowling_style": "Right-arm off break",
+    "batting_style": "Left-handed",
+    "price": "$200,000"
+  },
+  {
+    "player_name": "Mashrafe Mortaza",
+    "player_img": "https://en.wikipedia.org/wiki/File:Mashrafe_Mortaza_in_2018_(cropped).jpg",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "rating": 8.1,
+    "bowling_style": "Right-arm medium-fast",
+    "batting_style": "Right-handed",
+    "price": "$100,000"
+  },
+  {
+    "player_name": "Mustafizur Rahman",
+    "player_img": "https://en.wikipedia.org/wiki/File:Mustafizur_Rahman_in_2018_(cropped).jpg",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "rating": 8.7,
+    "bowling_style": "Left-arm fast-medium",
+    "batting_style": "Left-handed",
+    "price": "$130,000"
+  },
+  {
+    "player_name": "Mahmudullah Riyad",
+    "player_img": "https://en.wikipedia.org/wiki/File:Mahmudullah_in_2018_(cropped).jpg",
+    "player_country": "Bangladesh",
+    "player_role": "All-rounder",
+    "rating": 8.3,
+    "bowling_style": "Right-arm off break",
+    "batting_style": "Right-handed",
+    "price": "$110,000"
+  },
+  {
+    "player_name": "Kieron Pollard",
+    "player_img": "https://en.wikipedia.org/wiki/File:Kieron_Pollard_2021.jpg",
+    "player_country": "West Indies",
+    "player_role": "All-rounder",
+    "rating": 8.8,
+    "bowling_style": "Right-arm medium-fast",
+    "batting_style": "Right-handed",
+    "price": "$170,000"
+  },
+  {
+    "player_name": "AB de Villiers",
+    "player_img": "https://en.wikipedia.org/wiki/File:AB_de_Villiers_1.jpg",
+    "player_country": "South Africa",
+    "player_role": "Batsman",
+    "rating": 9.5,
+    "bowling_style": "Right-arm medium",
+    "batting_style": "Right-handed",
+    "price": "$220,000"
+  },
+  {
+    "player_name": "David Warner",
+    "player_img": "https://en.wikipedia.org/wiki/File:David_Warner_2015.jpg",
+    "player_country": "Australia",
+    "player_role": "Batsman",
+    "rating": 9.1,
+    "bowling_style": "Leg break",
+    "batting_style": "Left-handed",
+    "price": "$210,000"
+  }
+]
